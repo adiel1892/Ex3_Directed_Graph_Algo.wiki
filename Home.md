@@ -4,9 +4,13 @@ This task developed on Python , while Ex2 task was developed on Java.
 
 G1:
 Center: Java - 55 MS , Python - 15 MS.
+
 Shortest Path: Java - 50 MS , Python - 4 MS.
+
 TSP: Java - 160 MS , Python - 238 MS.
+
 Load: Java - 3 MS , Python - 2 MS.
+
 Save: Java - 3 MS , Python - 2 MS.
 
 G2:
