@@ -1,5 +1,13 @@
 # Welcome to the Ex3_Directed_Graph_Algo wiki!
 
+## In this wiki page you will find:
+
+Rum Time Algorithms
+
+Compare Table between Ex2 and Ex3.
+
+Computer Details
+
 
 
 ![Python](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.behance.net%2Fgallery%2F96750899%2FPython-Logo-Redesign&psig=AOvVaw1Y7aC1vqmSJ7qFlpvTvEsK&ust=1640605154183000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLCi-s2wgfUCFQAAAAAdAAAAABAD)
