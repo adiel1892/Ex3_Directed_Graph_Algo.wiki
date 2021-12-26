@@ -8,9 +8,7 @@ Compare Table between Ex2 and Ex3.
 
 Computer Details
 
-
-
-![Python](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.behance.net%2Fgallery%2F96750899%2FPython-Logo-Redesign&psig=AOvVaw1Y7aC1vqmSJ7qFlpvTvEsK&ust=1640605154183000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLCi-s2wgfUCFQAAAAAdAAAAABAD)
+![Python](/Users/adielbenmeir/Desktop/pythonimg.png)
 
 Here we're going to compare the run time for the algorithms of this task and Ex2 task.
 This task developed on Python , while Ex2 task was developed on Java.
