@@ -33,6 +33,15 @@ Center Point
 |G10000     |540MS/530MS        |1SEC267MS/1SEC200MS  |1sec903MS/650MS      |-/-           |-/-        |
 |G100000    |16SEC90MS/15SEC63MS|35SEC200MS/30SEC600MS|16sec709MS/19SEC200MS|Null          |Null       |
 
+|Python |Load        |Save         |Shortest Path|TSP       |Center      |
+|-------|------------|-------------|-------------|----------|------------|
+|G1     |2 MS        |2 MS         |4 MS         |238 MS    |15 MS       |
+|G2     |5 MS        |2 MS         |4 MS         |267 MS    |50 MS       |
+|G3     |6 MS        |6 MS         |4 MS         |618 MS    |230 MS      |
+|G1000  |45 MS       |140 MS       |64 MS        |1 MIN 3SEC|9 MIN 23 SEC|
+|G10000 |530 MS      |1 SEC 200 MS |650 MS       |-         |-           |
+|G100000|15 SEC 63 MS|30 SEC 600 MS|19 SEC 200 MS|-         |-           |
+
 ## Computer Details
 
 MacBook Air (13-inch, 2017)
