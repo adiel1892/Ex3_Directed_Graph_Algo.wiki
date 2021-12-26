@@ -2,6 +2,17 @@ Welcome to the Ex3_Directed_Graph_Algo wiki!
 Here we're going to compare the run time for the algorithms of this task and Ex2 task.
 This task developed on Python , while Ex2 task was developed on Java.
 
+
+
+|Java/Python|Load|Save|Shortest Path|TSP|Center|
+|-----------|----|----|-------------|---|------|
+|G1         |    |    |             |   |      |
+|G2         |    |    |             |   |      |
+|G3         |    |    |             |   |      |
+|G1000      |    |    |             |   |      |
+|G10000     |    |    |             |   |      |
+|G100000    |    |    |             |   |      |
+
 G1:
 Center: Java - 55 MS , Python - 15 MS.
 
