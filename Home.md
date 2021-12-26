@@ -6,6 +6,16 @@
 
 Here we're going to compare the run time for the algorithms of this task and Ex2 task.
 This task developed on Python , while Ex2 task was developed on Java.
+## The algorithms that we did tests on are:
+Load
+
+Save
+
+Shortest Path
+
+TSP
+
+Center Point
 
 ## Compare Table
 
