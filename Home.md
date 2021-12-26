@@ -5,7 +5,7 @@ This task developed on Python , while Ex2 task was developed on Java.
 
 
 |Java/Python|Load               |Save                 |Shortest Path        |TSP           |Center     |
-|-------------------------------|---------------------|---------------------|--------------|-----------|
+|-----------|-------------------|---------------------|---------------------|--------------|-----------|
 |G1         |3MS/2MS            |3MS/2MS              |50MS/4MS             |160MS/238MS   |55MS/15MS  |
 |G2         |5MS/5MS            |3MS/2MS              |50MS/4MS             |800MS/267MS   |55MS/50MS  |
 |G3         |6MS/6MS            |7MS/6MS              |51MS/4MS             |8SEC32MS/618MS|58MS /230MS|
