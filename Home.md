@@ -1,4 +1,5 @@
 Welcome to the Ex3_Directed_Graph_Algo wiki!
+![](/Users/adielbenmeir/Desktop/pythonimg.png)
 Here we're going to compare the run time for the algorithms of this task and Ex2 task.
 This task developed on Python , while Ex2 task was developed on Java.
 
