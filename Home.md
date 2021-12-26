@@ -2,13 +2,12 @@
 
 ## In this wiki page you will find:
 
-Rum Time Algorithms
+1. Rum Time Algorithms
 
-Compare Table between Ex2 and Ex3.
+2. Compare Table between Ex2 and Ex3.
 
-Computer Details
+3. Computer Details
 
-[pythonimg.png](Python)
 
 Here we're going to compare the run time for the algorithms of this task and Ex2 task.
 This task developed on Python , while Ex2 task was developed on Java.
