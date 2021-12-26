@@ -20,6 +20,6 @@ This task developed on Python , while Ex2 task was developed on Java.
 
 ## Computer Details
 
-MacBook Air (13-inch, 2017)
-Processor 1.8 GHz Dual-Core Intel Core i5
-Memory 8 GB 1600 MHz DDR3
+### MacBook Air (13-inch, 2017)
+### Processor 1.8 GHz Dual-Core Intel Core i5
+### Memory 8 GB 1600 MHz DDR3
