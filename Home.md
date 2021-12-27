@@ -2,11 +2,13 @@
 
 ## In this wiki page you will find:
 
-1. Rum Time Algorithms
+1. Run Time Algorithms
 
 2. Compare Table between Ex2 and Ex3.
 
 3. Computer Details
+
+4. How to run the program.
 
 
 Here we're going to compare the run time for the algorithms of this task and Ex2 task.
@@ -49,3 +51,11 @@ MacBook Air (13-inch, 2017)
 Processor 1.8 GHz Dual-Core Intel Core i5
 
 Memory 8 GB 1600 MHz DDR3
+
+## Running the program 
+
+1. Clone the project from the front page.
+
+2. Choose a graph from the data file that you want to run algorithms on.
+
+3. Run the main.
